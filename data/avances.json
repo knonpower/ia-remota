@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-06",
-  "estado": "Laboratorio · Producción no habilitada",
+  "actualizado": "2026-11-28",
+  "estado": "AutoRepair V1 · aceptación de laboratorio; reparación autónoma productiva deshabilitada",
   "corte_pruebas": {
     "fecha": "2026-11-05",
     "total": 783,
@@ -73,6 +73,13 @@
       "titulo": "Contrato de coordinación de tareas de programación validado en laboratorio",
       "resumen": "Se verificó un contrato sintético de tareas, confirmaciones y resultados con 17 pruebas automatizadas aprobadas y 7 comprobaciones negativas independientes. La validación es exclusivamente offline: no demuestra ejecución remota, aislamiento físico ni autorización para programar de forma autónoma.",
       "estado": "Verificado en laboratorio"
+    },
+    {
+      "id": "autorepair-v1-ar074",
+      "fecha": "2026-11-28",
+      "titulo": "AutoRepair V1: ciclo autónomo de laboratorio aprobado",
+      "resumen": "Un incidente inyectado en bases aisladas activó el orquestador periódico, diagnóstico remoto real, generación de código mediante IA, seis regresiones en sandbox, aplicación en una copia de laboratorio y notificación automática. Procesamiento: 9,67 segundos sin contar espera de temporizadores. Una corrección delimitada del puente de diagnóstico también fue instalada con autorización humana y 7/7 pruebas. No se habilitó reparación autónoma productiva ni se modificaron los equipos monitoreados durante la prueba integral.",
+      "estado": "Verificado en laboratorio"
     }
   ],
   "pendientes": [
@@ -91,10 +98,14 @@
     {
       "titulo": "Certificación antes de producción",
       "detalle": "Mantener ejecución autónoma y producción deshabilitadas hasta completar la validación de seguridad y la autorización correspondiente."
+    },
+    {
+      "titulo": "AutoRepair: observación y generalización",
+      "detalle": "Validar incidentes reales, recuperación tras reinicio y respaldo externo; ampliar los tipos de reparaciones y conectar los agentes al asistente operativo sin habilitar despliegue autónomo productivo."
     }
   ],
   "progreso": {
-    "nota": "Avance de hitos de validacion en laboratorio. No representa el porcentaje total de desarrollo ni la habilitacion para produccion.",
+    "nota": "Avance de hitos de validacion en laboratorio. No representa el porcentaje total de desarrollo ni la habilitacion para produccion. Los criterios históricos se conservan; la aceptación de AutoRepair V1 corresponde a una prueba separada.",
     "criterios": [
       {
         "nombre": "Infraestructura de desarrollo",
@@ -127,6 +138,10 @@
       {
         "nombre": "Certificacion y autorizacion productiva",
         "estado": "pendiente"
+      },
+      {
+        "nombre": "AutoRepair V1: ciclo integral delimitado de laboratorio",
+        "estado": "completado"
       }
     ]
   }
