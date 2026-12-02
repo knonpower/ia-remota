@@ -138,10 +138,6 @@
       {
         "nombre": "Certificacion y autorizacion productiva",
         "estado": "pendiente"
-      },
-      {
-        "nombre": "AutoRepair V1: ciclo integral delimitado de laboratorio",
-        "estado": "completado"
       }
     ]
   }
